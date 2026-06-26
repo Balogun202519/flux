@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fluxa – The Universal Financial Card</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="fluxa.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <div class="logo">
+        <img src="/asset/fluxa.png" alt="fluxa-logo" />
+        <a href="#">fluxa</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#how">How to use</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#" class="has-arrow">More Links</a></li>
+      </ul>
+      <a href="#" class="nav-cta">Get Your Card <span class="arrow">→</span></a>
+      <div class="nav-hamburger" onclick="this.classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-cards reveal">
+        <!-- Balance bubble -->
+        <div class="balance-bubble">
+          <div class="label">CoinDumb</div>
+          <div class="amount">
+            $20,234<span style="font-size: 12px; opacity: 0.6">.74</span>
+          </div>
+          <div class="change">↑ +2.4%</div>
+        </div>
+
+        <!-- Cards -->
+        <div class="card-float card-dark-main">
+          <span class="card-number">2346 8734 9001 5241</span>
+          <span class="visa-logo">VISA</span>
+        </div>
+        <div class="card-float card-green">
+          <span class="card-number">2346 8734 9001</span>
+          <span class="visa-logo">VISA</span>
+        </div>
+        <div class="card-float card-white">
+          <span class="card-number">2346 8734 9001</span>
+          <span class="visa-logo">VISA</span>
+        </div>
+
+        <!-- Link chip -->
+        <div class="link-chip">
+          <span>Linked Accounts</span>
+          <div class="link-icons">
+            <div class="link-icon" style="background: #f97316; color: white">
+              ◆
+            </div>
+            <div class="link-icon" style="background: #3b82f6; color: white">
+              ◈
+            </div>
+            <div class="link-icon" style="background: #22c55e; color: white">
+              ◉
+            </div>
+            <div
+              class="link-icon"
+              style="
+                background: rgba(255, 255, 255, 0.1);
+                color: rgba(255, 255, 255, 0.5);
+              "
+            >
+              +
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero box -->
+      <div class="hero-box reveal" style="transition-delay: 0.15s">
+        <h1>One Card. Unlimited <span class="accent">Possibilities.</span></h1>
+        <p>
+          Spend using local currency, stablecoins, or your balances through one
+          connected payment experience.
+        </p>
+        <a href="#" class="hero-cta">Get your card</a>
+      </div>
+    </section>
+
+    <!-- BUILT FOR -->
+    <section style="background: white">
+      <div class="built-for">
+        <div class="section-eyebrow reveal">Built For A Global Generation</div>
+        <ul class="built-for-list">
+          <li class="reveal">
+            <span
+              ><span class="light">Crypto</span>-<strong>Native Users</strong
+              ><span class="comma">,</span></span
+            ><span class="arrow-icon">↗</span>
+          </li>
+          <li class="reveal">
+            <span
+              ><span class="light">Free</span><strong>lancers</strong
+              ><span class="comma">,</span></span
+            ><span class="arrow-icon">↗</span>
+          </li>
+          <li class="reveal">
+            <span
+              ><span class="light">Digital </span><strong>Entrepreneurs</strong
+              ><span class="comma">,</span></span
+            ><span class="arrow-icon">↗</span>
+          </li>
+          <li class="reveal">
+            <span
+              ><span class="light">Trave</span><strong>lers</strong
+              ><span class="comma">,</span></span
+            ><span class="arrow-icon">↗</span>
+          </li>
+          <li class="reveal">
+            <span
+              ><span class="light">Internet </span><strong>Businesses</strong
+              ><span class="comma">,</span></span
+            ><span class="arrow-icon">↗</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <div class="partners">
+      <span>◎ CIRCLE</span>
+      <span>coinbase</span>
+      <span>VISA</span>
+      <span>◈ phantom</span>
+      <span
+        >≡ SOL <em style="font-style: normal; font-size: 11px">mint</em></span
+      >
+      <span>✦ crypto.com</span>
+    </div>
+
+    <!-- TWO SYSTEMS -->
+    <div style="background: var(--black)">
+      <div class="two-systems">
+        <div class="two-systems-left reveal">
+          <h2>
+            Two <span class="gray">Financial</span><br />
+            Systems<span style="color: var(--green)">,</span><br />
+            <span class="gray">One</span> Experience<span class="period"
+              >.</span
+            >
+          </h2>
+        </div>
+        <div class="two-systems-right reveal" style="transition-delay: 0.15s">
+          <div class="sculpture-wrap" style="margin-bottom: 32px">
+            <div class="sculpture"></div>
+          </div>
+          <p>
+            Fluxa removes the barrier between traditional banking and crypto by
+            combining both into one connected financial platform
+          </p>
+          <a href="#" class="btn-outline">Join The Waitlist</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <div style="background: var(--black); padding: 0 0 80px">
+      <div class="how-it-works" id="how">
+        <h3>How It Works</h3>
+
+        <!-- Carousel wrapper -->
+        <div class="carousel">
+          <div class="carousel-track">
+            <!-- Step 1 -->
+            <div class="step-card carousel-slide">
+              <div class="step-visual step-1-bg">
+                <div style="text-align: center">
+                  <div class="create-account-btn">Create Account →</div>
+                  <div
+                    style="
+                      margin-top: 16px;
+                      display: flex;
+                      gap: 8px;
+                      justify-content: center;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 50%;
+                        background: linear-gradient(135deg, #1a1a2e, #3d3d6e);
+                        border: 2px solid rgba(255, 255, 255, 0.1);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 50%;
+                        background: linear-gradient(135deg, #2a2a4e, #4d4d8e);
+                        border: 2px solid rgba(255, 255, 255, 0.1);
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="step-info">
+                <div class="step-label">Step 1</div>
+                <div class="step-desc">Create your Fluxa account.</div>
+              </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="step-card carousel-slide">
+              <div class="step-visual step-2-bg">
+                <div style="text-align: center">
+                  <div
+                    style="
+                      width: 60px;
+                      height: 60px;
+                      background: linear-gradient(135deg, #333, #555);
+                      border-radius: 50%;
+                      margin: 0 auto 10px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 24px;
+                      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+                    "
+                  >
+                    🔗
+                  </div>
+                  <div
+                    style="
+                      font-size: 10px;
+                      color: rgba(255, 255, 255, 0.5);
+                      font-weight: 600;
+                    "
+                  >
+                    Link / Fund
+                  </div>
+                </div>
+              </div>
+              <div class="step-info">
+                <div class="step-label">Step 2</div>
+                <div class="step-desc">
+                  Connect your bank account or fund your crypto wallet.
+                </div>
+              </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="step-card carousel-slide">
+              <div class="step-visual step-3-bg">
+                <div class="mini-card">
+                  <span class="mini-card-num">2346 8734 9001 52</span>
+                </div>
+              </div>
+              <div class="step-info">
+                <div class="step-label">Step 3</div>
+                <div class="step-desc">
+                  Use your Fluxa card to spend online globally.
+                </div>
+              </div>
+            </div>
+            <!-- Step 4 -->
+            <div class="step-card carousel-slide">
+              <div class="step-visual step-4-bg">
+                <div class="money-pile">
+                  <div class="bill"></div>
+                  <div class="bill"></div>
+                  <div class="bill"></div>
+                </div>
+              </div>
+              <div class="step-info">
+                <div class="step-label">Step 4</div>
+                <div class="step-desc">
+                  Fluxa bridges the transfers, conversions between crypto and
+                  fiat.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dot indicators -->
+          <div class="carousel-dots">
+            <button class="carousel-dot active" data-index="0"></button>
+            <button class="carousel-dot" data-index="1"></button>
+            <button class="carousel-dot" data-index="2"></button>
+            <button class="carousel-dot" data-index="3"></button>
+          </div>
+
+          <!-- Prev / Next arrows -->
+          <button class="carousel-arrow carousel-prev" aria-label="Previous">
+            ‹
+          </button>
+          <button class="carousel-arrow carousel-next" aria-label="Next">
+            ›
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECURE BY DESIGN -->
+    <section style="background: white; padding: 80px 0 0">
+      <div class="secure-section">
+        <div class="secure-left reveal">
+          <h2>
+            Secure by <em>Design<span style="color: var(--green)">.</span></em>
+          </h2>
+          <p>
+            Built with modern financial-security infrastructure across both
+            traditional and blockchain systems.
+          </p>
+          <a
+            href="#"
+            class="btn-solid"
+            style="margin-bottom: 32px; display: inline-block"
+            >Read our technical doc</a
+          >
+          <div class="security-tags">
+            <span class="tag tag-green">Blockchain Infrastructure</span>
+            <span class="tag tag-gray">Biometric Authorization</span>
+            <span class="tag tag-green">Fraud Monitoring</span>
+            <span class="tag tag-gray">Transaction Alerts</span>
+            <span class="tag tag-gray">Local Bank Authorization</span>
+            <span class="tag tag-green">Card Freezing</span>
+            <span class="tag tag-gray">Control Systems</span>
+            <span class="tag tag-gray">Biometric Authentication</span>
+            <span class="tag tag-green">PIN Control</span>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay: 0.15s">
+          <div
+            style="
+              background: #f5f5f5;
+              border-radius: 24px;
+              padding: 32px;
+              height: 340px;
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            "
+          >
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  background: white;
+                  padding: 12px 16px;
+                  border-radius: 12px;
+                  font-size: 13px;
+                  font-weight: 600;
+                  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <span
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: #22c55e;
+                    display: block;
+                  "
+                ></span>
+                Blockchain Infrastructure
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  background: white;
+                  padding: 12px 16px;
+                  border-radius: 12px;
+                  font-size: 13px;
+                  font-weight: 600;
+                  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <span
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: #3b82f6;
+                    display: block;
+                  "
+                ></span>
+                Fraud Monitoring
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  background: white;
+                  padding: 12px 16px;
+                  border-radius: 12px;
+                  font-size: 13px;
+                  font-weight: 600;
+                  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <span
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: #f59e0b;
+                    display: block;
+                  "
+                ></span>
+                Transaction Alerts
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  background: white;
+                  padding: 12px 16px;
+                  border-radius: 12px;
+                  font-size: 13px;
+                  font-weight: 600;
+                  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <span
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: #b8ff45;
+                    display: block;
+                  "
+                ></span>
+                Biometric Authentication
+              </div>
+            </div>
+            <div
+              style="
+                font-size: 12px;
+                color: #888;
+                text-align: center;
+                padding-top: 12px;
+                border-top: 1px solid rgba(0, 0, 0, 0.06);
+              "
+            >
+              256-bit encryption · ISO 27001 · PCI DSS Level 1
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANAGE ALL IN ONE PLACE -->
+    <section class="manage-all">
+      <div class="cards-display reveal">
+        <div class="display-card dc-dark">
+          <div class="card-num">2346 8734</div>
+        </div>
+        <div class="display-card dc-green">
+          <div class="card-num" style="color: rgba(0, 0, 0, 0.5)">
+            2346 8734 9001 5241
+          </div>
+        </div>
+        <div class="display-card dc-blue">
+          <div class="card-num">2346 8734</div>
+        </div>
+      </div>
+      <h2 class="reveal" style="transition-delay: 0.15s">
+        Manage All<br /><span style="color: rgba(255, 255, 255, 0.35)"
+          >In One Place.</span
+        >
+      </h2>
+      <div class="app-buttons reveal" style="transition-delay: 0.25s">
+        <a href="#" class="app-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-google-play"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M14.222 9.374c1.037-.61 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96zm-3.595 2.116L7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055zM1 13.396V2.603L6.846 8zM1.03 1.27l6.553 6.05 3.044-2.81L3.333.215C2.39-.341 1.231.24 1.03 1.27"
+            />
+          </svg>
+          <div style="text-align: left">
+            <div style="font-size: 9px; font-weight: 500; opacity: 0.6">
+              GET IT ON
+            </div>
+            <div>Google Play</div>
+          </div>
+        </a>
+        <a href="#" class="app-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-apple"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"
+            />
+            <path
+              d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"
+            />
+          </svg>
+          <div style="text-align: left">
+            <div style="font-size: 9px; font-weight: 500; opacity: 0.6">
+              DOWNLOAD ON THE
+            </div>
+            <div>App Store</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FUTURE OF FINANCE -->
+    <section class="future-section">
+      <div class="eyebrow reveal">We Are The Future</div>
+      <div class="future-body">
+        <p class="reveal" style="transition-delay: 0.05s">
+          <strong>The next</strong> era of finance will
+          <strong>combine traditional banking and digital assets.</strong>
+        </p>
+        <p class="reveal" style="transition-delay: 0.1s">
+          <span class="fluxa-inline">🪐 Fluxa</span> is
+          <strong>building</strong> the infrastructure
+          <strong>connecting both</strong> worlds.
+        </p>
+        <a
+          href="#"
+          class="btn-solid reveal"
+          style="transition-delay: 0.15s; display: inline-block"
+          >Read our resources</a
+        >
+      </div>
+
+      <h2
+        class="reveal"
+        style="
+          font-size: clamp(36px, 6vw, 80px);
+          letter-spacing: -2px;
+          margin: 0 auto 40px;
+          max-width: 700px;
+        "
+      >
+        <span class="light">Built </span>For the Future Of<br /><span
+          class="accent"
+          >Money<span style="color: #373837">.</span></span
+        >
+      </h2>
+
+      <!-- Phone mockup -->
+      <div class="phone-mockup reveal" style="transition-delay: 0.15s">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-header">
+            <div class="phone-logo">
+              <img src="/asset/fluxa.png" alt="" />Fluxa
+            </div>
+            <div style="display: flex; gap: 4px">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-bell-fill"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="phone-balance">
+            <div class="label">CoinDumb</div>
+            <div class="amount">$20,234<span class="cents">.74</span></div>
+          </div>
+          <div class="phone-card">
+            <div class="phone-card-visa">VISA</div>
+            <div class="phone-card-num">2346 8734 9001 5241</div>
+          </div>
+          <div class="phone-actions">
+            <div class="phone-action-btn">Send</div>
+            <div class="phone-action-btn">Receive</div>
+            <div class="phone-action-btn">Swap</div>
+            <div class="phone-action-btn">Pay</div>
+          </div>
+          <div class="phone-txns">
+            <div class="phone-txn">
+              <div class="phone-txn-name">Amazon Purchase</div>
+              <div class="phone-txn-amount neg">-$54</div>
+            </div>
+            <div class="phone-txn">
+              <div class="phone-txn-name">Crypto Transfer</div>
+              <div class="phone-txn-amount">+$1.3</div>
+            </div>
+            <div class="phone-txn">
+              <div class="phone-txn-name">Netflix</div>
+              <div class="phone-txn-amount neg">-$15</div>
+            </div>
+            <a
+              href="#"
+              class="watch-demo-btn reveal"
+              style="transition-delay: 0.2s"
+              >▶ Watch Demo</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <div style="background: #f5f5f5">
+      <section class="faq-section">
+        <div class="eyebrow reveal">FAQ</div>
+        <h2 class="reveal">
+          You <span class="light">might</span> want to know
+        </h2>
+
+        <div class="faq-item open reveal">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            What is Fluxa?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            Fluxa is a universal payment platform that combines a crypto wallet,
+            local bank account, and payment card into one seamless experience.
+          </div>
+        </div>
+
+        <div class="faq-item reveal" style="transition-delay: 0.05s">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Can I spend crypto directly with my Fluxa card?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            Yes! Fluxa automatically converts your crypto to local currency at
+            the point of sale, so you can use your card anywhere Visa is
+            accepted.
+          </div>
+        </div>
+
+        <div class="faq-item reveal" style="transition-delay: 0.1s">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Does Fluxa support local bank transfers?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            Absolutely. Fluxa connects to your local bank account, enabling
+            seamless transfers between fiat and crypto with competitive rates.
+          </div>
+        </div>
+
+        <div class="faq-item reveal" style="transition-delay: 0.15s">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Is Fluxa available for international payments?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            Yes. Fluxa works globally wherever Visa is accepted. You can
+            transact in local currencies, stablecoins, or other digital assets
+            across 180+ countries.
+          </div>
+        </div>
+
+        <div class="faq-item reveal" style="transition-delay: 0.2s">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            How secure is Fluxa?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            Fluxa is built on enterprise-grade security infrastructure including
+            256-bit encryption, biometric authentication, real-time fraud
+            monitoring, and PCI DSS Level 1 compliance.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <img src="/asset/fluxa.png" alt="" />
+              <a href="#">Fluxa</a>
+            </div>
+          </div>
+          <p class="footer-tagline">
+            Spend globally, hold digital assets, and manage your money without
+            switching platforms.
+          </p>
+          <div class="footer-social">
+            <div class="footer-social-icon">
+              <a href="https://x.com/"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  fill="currentColor"
+                  class="bi bi-twitter-x"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div class="footer-social-icon">
+              <a href="https://www.linkedin.com/feed/"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  fill="currentColor"
+                  class="bi bi-linkedin"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <div class="footer-social-icon">
+              <a href="https://discord.com/"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  fill="currentColor"
+                  class="bi bi-discord"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M13.545 2.907a13.2 13.2 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.2 12.2 0 0 0-3.658 0 8 8 0 0 0-.412-.833.05.05 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.04.04 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032q.003.022.021.037a13.3 13.3 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019q.463-.63.818-1.329a.05.05 0 0 0-.01-.059l-.018-.011a9 9 0 0 1-1.248-.595.05.05 0 0 1-.02-.066l.015-.019q.127-.095.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.05.05 0 0 1 .053.007q.121.1.248.195a.05.05 0 0 1-.004.085 8 8 0 0 1-1.249.594.05.05 0 0 0-.03.03.05.05 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.2 13.2 0 0 0 4.001-2.02.05.05 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.03.03 0 0 0-.02-.019m-8.198 7.307c-.789 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612m5.316 0c-.788 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div class="footer-social-icon">
+              <a href="https://www.tiktok.com/en/"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  fill="currentColor"
+                  class="bi bi-tiktok"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Universal Card</a></li>
+            <li><a href="#">Crypto Wallet</a></li>
+            <li><a href="#">Transfers</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Compliance</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Fluxa Infra. All rights reserved.</span>
+      </div>
+      <div class="footer-image">
+        <img src="asset/footer-art2.png" alt="Footer Artwork" />
+      </div>
+    </footer>
+
+    <script src="fluxa.js"></script>
+  </body>
+</html>
